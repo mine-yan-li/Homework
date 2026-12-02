@@ -1,12 +1,10 @@
 # 41443116
 
-# Homework 3：Circular Linked List - Polynomial ADT
-
 ## 一、解題說明
 
-這次作業使用 Circular Linked List（環狀鏈結串列）實作多項式 ADT，完成多項式的輸入、輸出、複製、指定、相加、相減、相乘，以及代入數值計算。
+用Circular Linked List實作多項式ADT，完成多項式的輸入、輸出、複製、指定、相加、相減、相乘，以及代入數值計算。
 
-與上次使用動態陣列的方式不同，這次改用鏈結串列儲存每一項多項式。每個節點都會存放係數（Coefficient）、指數（Exponent），以及指向下一個節點的指標（Link）。
+用鏈結串列儲存每一項多項式。每個節點都會存放係數（Coefficient）、指數（Exponent），以及指向下一個節點的指標（Link）。
 
 例如：
 
