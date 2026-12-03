@@ -276,7 +276,6 @@ public:
     }
 };
 
-// Circular linked list with one header node.
 template <class T>
 class Chain {
     friend class ChainIterator<T>;
