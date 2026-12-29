@@ -49,10 +49,10 @@ $$
 
 每個節點包含：
 
-- `row`：元素所在的列。
-- `col`：元素所在的行。
-- `value`：元素的數值。
-- `next`：指向下一個節點。
+ `row`：元素所在的列。
+ `col`：元素所在的行。
+ `value`：元素的數值。
+ `next`：指向下一個節點。
 
 例如：
 
@@ -194,8 +194,8 @@ using namespace std;
 
 其中：
 
-- `iostream`：負責矩陣及選單的輸入與輸出。
-- `namespace std`：讓程式可以直接使用 `cout`、`cin`、`endl`、`istream` 及 `ostream`。
+ `iostream`：負責矩陣及選單的輸入與輸出。
+ `namespace std`：讓程式可以直接使用 `cout`、`cin`、`endl`、`istream` 及 `ostream`。
 
 本次使用 `double` 儲存矩陣元素，因此可以輸入整數、負數及小數。
 
@@ -429,8 +429,8 @@ if (current != 0 &&
 
 此時分成兩種情況：
 
-- 新數值不為 0：更新原本節點的 `value`。
-- 新數值為 0：刪除原本節點，因為 Sparse Matrix 不需要儲存零元素。
+ 新數值不為 0：更新原本節點的 `value`。
+ 新數值為 0：刪除原本節點，因為 Sparse Matrix 不需要儲存零元素。
 
 刪除節點時：
 
